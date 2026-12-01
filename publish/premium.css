@@ -290,3 +290,19 @@ a.pm-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px color-mix
   .pm-video-play span { gap: 8px; padding: 7px 12px 7px 7px; }
   .pm-video-play span::before { width: 24px; height: 24px; background-size: 16px; }
 }
+
+/* Founder Bottleneck Sprint (Biz Ops Advisory) */
+.pm .sprint-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 48px); margin: 0 0 40px; }
+.pm .sprint-box { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 4vw, 56px); background: var(--color-bg); border-radius: var(--pm-radius); padding: clamp(24px, 3.5vw, 44px); }
+.pm .sprint-gets { margin: 0; padding: 0; list-style: none; }
+.pm .sprint-gets li { position: relative; padding: 10px 0 10px 28px; border-top: 1px solid var(--pm-line); font-size: 15.5px; line-height: 24px; }
+.pm .sprint-gets li:first-child { border-top: 0; }
+.pm .sprint-gets li::before { content: ""; position: absolute; left: 2px; top: 17px; width: 12px; height: 7px; border-left: 2px solid var(--color-accent-2); border-bottom: 2px solid var(--color-accent-2); transform: rotate(-45deg); }
+.pm .sprint-facts { margin: 0; display: grid; gap: 18px; align-content: start; }
+.pm .sprint-facts dt { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); margin: 0 0 4px; }
+.pm .sprint-facts dd { margin: 0; font-size: 15.5px; line-height: 24px; font-weight: 600; }
+@media (max-width: 860px) {
+  .pm .sprint-steps, .pm .sprint-box { grid-template-columns: 1fr; }
+}
+.pm-tint .pm-case { background: var(--pm-white); }
+.pm-case p.pm-case-note { font-size: 14px; font-style: italic; margin: -12px 0 24px; }
