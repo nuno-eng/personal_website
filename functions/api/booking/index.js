@@ -1,5 +1,5 @@
 // POST /api/booking  -> creates a discovery call
-// Body: { start, name, email, agency, website?, agencyType, teamSize, problem, urgency, heardFrom?, lang, tz, source, honeypot }
+// Body: { start, name, email, agency (business name), website?, agencyType (business type), teamSize, problem, urgency, heardFrom?, lang, tz, source, honeypot }
 import { isSlotAvailable } from '../../_lib/availability.js';
 import { calendarConfigured } from '../../_lib/google-calendar.js';
 import { ERR, createBooking, parseForm } from '../../_lib/booking-core.js';

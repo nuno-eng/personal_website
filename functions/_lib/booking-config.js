@@ -36,7 +36,9 @@ export const KINDS = {
 export const kindOf = (k) => (k === 'networking' ? 'networking' : 'discovery');
 
 export const CHOICES = {
-  agencyType: ['creative', 'production', 'marketing', 'brand-activation', 'other'],
+  // The form asks about any kind of business. The last three are the old agency-only options, still
+  // accepted (and labelled) for earlier bookings and pages cached before the change.
+  agencyType: ['agency', 'production', 'professional-services', 'retail-ecommerce', 'hospitality', 'manufacturing', 'health', 'other', 'creative', 'marketing', 'brand-activation'],
   teamSize: ['1-5', '6-15', '16-50', '50+'],
   urgency: ['asap', '3-months', 'exploring'],
   heardFrom: ['linkedin', 'google', 'newsletter', 'referral', 'event', 'other'],
@@ -44,13 +46,13 @@ export const CHOICES = {
 
 export const LABELS = {
   en: {
-    agencyType: { creative: 'Creative / design', production: 'Production', marketing: 'Marketing / advertising', 'brand-activation': 'Brand activation / signage', other: 'Other' },
+    agencyType: { agency: 'Agency / creative / marketing', production: 'Production / events', 'professional-services': 'Professional services', 'retail-ecommerce': 'Retail / e-commerce', hospitality: 'Hospitality / food', manufacturing: 'Manufacturing / trades', health: 'Health / care', other: 'Other', creative: 'Creative / design agency', marketing: 'Marketing / advertising agency', 'brand-activation': 'Brand activation / signage' },
     teamSize: { '1-5': '1–5', '6-15': '6–15', '16-50': '16–50', '50+': '50+' },
     urgency: { asap: 'As soon as possible', '3-months': 'In the next 3 months', exploring: 'Just exploring' },
     heardFrom: { linkedin: 'LinkedIn', google: 'Google', newsletter: 'Newsletter', referral: 'Referral', event: 'Event', other: 'Other' },
   },
   pt: {
-    agencyType: { creative: 'Criativa / design', production: 'Produção', marketing: 'Marketing / publicidade', 'brand-activation': 'Brand activation / sinalética', other: 'Outra' },
+    agencyType: { agency: 'Agência / criativa / marketing', production: 'Produção / eventos', 'professional-services': 'Serviços profissionais', 'retail-ecommerce': 'Retalho / e-commerce', hospitality: 'Restauração / hotelaria', manufacturing: 'Indústria / ofícios', health: 'Saúde / cuidados', other: 'Outro', creative: 'Agência criativa / design', marketing: 'Agência de marketing / publicidade', 'brand-activation': 'Brand activation / sinalética' },
     teamSize: { '1-5': '1–5', '6-15': '6–15', '16-50': '16–50', '50+': '50+' },
     urgency: { asap: 'O mais rápido possível', '3-months': 'Nos próximos 3 meses', exploring: 'Só a explorar' },
     heardFrom: { linkedin: 'LinkedIn', google: 'Google', newsletter: 'Newsletter', referral: 'Recomendação', event: 'Evento', other: 'Outro' },
