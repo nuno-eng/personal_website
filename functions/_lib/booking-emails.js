@@ -29,7 +29,7 @@ function answerRows(x) {
     ];
   }
   return [
-    ['Name', x.name], ['Email', x.email], ['Agency', x.agency], ['Website', x.website || '-'],
+    ['Name', x.name], ['Email', x.email], ['Business', x.agency], ['Website', x.website || '-'],
     ['Type', L.agencyType[x.agency_type] || '-'], ['Team size', L.teamSize[x.team_size] || '-'],
     ['Urgency', L.urgency[x.urgency] || '-'], ['Heard from', L.heardFrom[x.heard_from] || '-'],
     ['Problem', x.problem], ['Language', `${x.lang} · their time zone ${x.tz}`], ['Source', x.source || '-'],

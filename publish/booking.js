@@ -11,14 +11,14 @@
       suggested: 'Thanks. I\u2019ve got your suggested times and will confirm one by the end of the next working day. A copy is on its way to your inbox.', backToTimes: 'Back to available times',
       title: 'Book a 30-minute discovery call', sub: 'Pick a time. Shown in your time zone: ', loading: 'Loading available times…',
       none: 'No times are available in the next four weeks. Email support@nabiaedge.com and I’ll find one.', loadError: 'Could not load available times. Refresh the page or email support@nabiaedge.com.',
-      change: 'Change time', name: 'Your name', email: 'Email', agency: 'Agency name', website: 'Website (optional)', agencyType: 'What kind of agency is it?', teamSize: 'How many people work in the business?',
+      change: 'Change time', name: 'Your name', email: 'Email', agency: 'Business name', website: 'Website (optional)', agencyType: 'What kind of business is it?', teamSize: 'How many people work in the business?',
       problem: 'What’s the one operational problem you most want to fix?', urgency: 'How soon do you want to fix it?', heardFrom: 'How did you hear about me? (optional)', choose: 'Choose…',
       confirm: 'Confirm booking', sending: 'Booking…', required: 'Please fill in all required fields.', network: 'Network error. Try again.',
       privacy: 'Your answers are only used to prepare for the call. <a href="/privacy/">Privacy policy</a>.',
       manageTitle: 'Your discovery call', current: 'Currently booked for', cancel: 'Cancel this call', cancelConfirm: 'Cancel the call? This can’t be undone.',
       cancelled: 'Your call is cancelled. A confirmation is on its way to your inbox.', rebook: 'Book a new time', reschedule: 'Or pick a new time', moveTo: 'Move my call to this time',
       moved: 'Done. Your call is moved and the calendar invitation is updated.', invalid: 'This link is invalid or has expired.', past: 'This call has already taken place.', wasCancelled: 'This call was cancelled.',
-      agencyTypes: { 'brand-activation': 'Brand activation / signage', creative: 'Creative / design', marketing: 'Marketing / advertising', production: 'Production', other: 'Other' },
+      agencyTypes: { agency: 'Agency / creative / marketing', production: 'Production / events', 'professional-services': 'Professional services', 'retail-ecommerce': 'Retail / e-commerce', hospitality: 'Hospitality / food', manufacturing: 'Manufacturing / trades', health: 'Health / care', other: 'Other' },
       teamSizes: { '1-5': '1–5', '6-15': '6–15', '16-50': '16–50', '50+': '50+' },
       urgencies: { asap: 'As soon as possible', '3-months': 'In the next 3 months', exploring: 'Just exploring' },
       heard: { linkedin: 'LinkedIn', google: 'Google', newsletter: 'Newsletter', referral: 'Referral', event: 'Event', other: 'Other' },
@@ -31,14 +31,14 @@
       suggested: 'Obrigado. Recebi as suas sugestões e confirmo uma até ao fim do próximo dia útil. Vai receber uma cópia por email.', backToTimes: 'Voltar às horas disponíveis',
       title: 'Marcar uma chamada exploratória de 30 minutos', sub: 'Escolha uma hora. No seu fuso horário: ', loading: 'A carregar horas disponíveis…',
       none: 'Não há horas disponíveis nas próximas quatro semanas. Escreva para support@nabiaedge.com e encontro uma.', loadError: 'Não foi possível carregar as horas. Atualize a página ou escreva para support@nabiaedge.com.',
-      change: 'Mudar hora', name: 'O seu nome', email: 'Email', agency: 'Nome da agência', website: 'Website (opcional)', agencyType: 'Que tipo de agência é?', teamSize: 'Quantas pessoas trabalham no negócio?',
+      change: 'Mudar hora', name: 'O seu nome', email: 'Email', agency: 'Nome da empresa', website: 'Website (opcional)', agencyType: 'Que tipo de negócio é?', teamSize: 'Quantas pessoas trabalham no negócio?',
       problem: 'Qual é o problema operacional que mais quer resolver?', urgency: 'Quando quer resolvê-lo?', heardFrom: 'Como me conheceu? (opcional)', choose: 'Escolha…',
       confirm: 'Confirmar marcação', sending: 'A marcar…', required: 'Preencha todos os campos obrigatórios.', network: 'Erro de rede. Tente novamente.',
       privacy: 'As suas respostas só são usadas para preparar a chamada. <a href="/pt/privacy/">Política de privacidade</a>.',
       manageTitle: 'A sua chamada exploratória', current: 'Marcada para', cancel: 'Cancelar esta chamada', cancelConfirm: 'Cancelar a chamada? Não é possível desfazer.',
       cancelled: 'A chamada foi cancelada. Vai receber uma confirmação por email.', rebook: 'Marcar nova hora', reschedule: 'Ou escolha uma nova hora', moveTo: 'Mudar a chamada para esta hora',
       moved: 'Feito. A chamada foi mudada e o convite de calendário atualizado.', invalid: 'Este link é inválido ou expirou.', past: 'Esta chamada já decorreu.', wasCancelled: 'Esta chamada foi cancelada.',
-      agencyTypes: { 'brand-activation': 'Brand activation / sinalética', creative: 'Criativa / design', marketing: 'Marketing / publicidade', production: 'Produção', other: 'Outra' },
+      agencyTypes: { agency: 'Agência / criativa / marketing', production: 'Produção / eventos', 'professional-services': 'Serviços profissionais', 'retail-ecommerce': 'Retalho / e-commerce', hospitality: 'Restauração / hotelaria', manufacturing: 'Indústria / ofícios', health: 'Saúde / cuidados', other: 'Outro' },
       teamSizes: { '1-5': '1–5', '6-15': '6–15', '16-50': '16–50', '50+': '50+' },
       urgencies: { asap: 'O mais rápido possível', '3-months': 'Nos próximos 3 meses', exploring: 'Só a explorar' },
       heard: { linkedin: 'LinkedIn', google: 'Google', newsletter: 'Newsletter', referral: 'Recomendação', event: 'Evento', other: 'Outro' },
@@ -197,7 +197,7 @@
     return       '<div class="bk-row"><label><span>' + esc(t.name) + ' *</span><input class="input" id="' + id + '-name" name="name" autocomplete="name" required maxlength="100"></label>' +
       '<label><span>' + esc(t.email) + ' *</span><input class="input" id="' + id + '-email" name="email" type="email" autocomplete="email" required></label></div>' +
       '<div class="bk-row"><label><span>' + esc(t.agency) + ' *</span><input class="input" id="' + id + '-agency" name="agency" autocomplete="organization" required maxlength="200"></label>' +
-      '<label><span>' + esc(t.website) + '</span><input class="input" id="' + id + '-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="agency.com" maxlength="200"></label></div>' +
+      '<label><span>' + esc(t.website) + '</span><input class="input" id="' + id + '-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" maxlength="200"></label></div>' +
       '<div class="bk-row"><label><span>' + esc(t.agencyType) + ' *</span><select class="input" id="' + id + '-type" name="agencyType" required>' + options(t.agencyTypes, t) + '</select></label>' +
       '<label><span>' + esc(t.teamSize) + ' *</span><select class="input" id="' + id + '-size" name="teamSize" required>' + options(t.teamSizes, t) + '</select></label></div>' +
       '<label><span>' + esc(t.problem) + ' *</span><textarea class="input" id="' + id + '-problem" name="problem" required maxlength="2000"></textarea></label>' +

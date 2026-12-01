@@ -80,7 +80,7 @@ export async function createBooking(env, base, b, start, { ipHash = null, waitUn
       description: (booking.kind === 'networking'
         ? [`Company: ${booking.agency}`, `Website / LinkedIn: ${booking.website || '-'}`, `Heard from: ${booking.heard_from ? L.heardFrom[booking.heard_from] : '-'}`, '',
             'Wants to talk about:', booking.problem]
-        : [`Agency: ${booking.agency}`, `Website: ${booking.website || '-'}`, `Type: ${L.agencyType[booking.agency_type]}`, `Team size: ${L.teamSize[booking.team_size]}`,
+        : [`Business: ${booking.agency}`, `Website: ${booking.website || '-'}`, `Type: ${L.agencyType[booking.agency_type]}`, `Team size: ${L.teamSize[booking.team_size]}`,
             `Urgency: ${L.urgency[booking.urgency]}`, `Heard from: ${booking.heard_from ? L.heardFrom[booking.heard_from] : '-'}`, '',
             'Problem to fix:', booking.problem]
       ).concat(['', `Reschedule or cancel: ${await manageLink(env, base, booking)}`]).join('\n'),
