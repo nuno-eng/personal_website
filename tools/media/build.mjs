@@ -24,18 +24,18 @@ const SUB = {
   pt: 'Fundador, NabiaEdge &middot; Ex-oficial dos Fuzileiros &middot; 7,5 anos na Amazon',
 };
 const SHARE = [
-  { out: 'home', lang: 'en', kicker: 'Nuno Fontoura', title: 'Your agency shouldn&rsquo;t stop <b>when you do.</b>' },
-  { out: 'home-pt', lang: 'pt', kicker: 'Nuno Fontoura', title: 'A sua ag&ecirc;ncia n&atilde;o devia <b>depender de si para tudo.</b>' },
+  { out: 'home', lang: 'en', kicker: 'Nuno Fontoura', title: 'Your business shouldn&rsquo;t stop <b>when you do.</b>' },
+  { out: 'home-pt', lang: 'pt', kicker: 'Nuno Fontoura', title: 'A sua empresa n&atilde;o devia <b>depender de si para tudo.</b>' },
   { out: 'about', lang: 'en', kicker: 'About', title: 'Operations under pressure in <b>three very different worlds.</b>' },
   { out: 'business-advisory', lang: 'en', kicker: 'Biz Ops Advisory', title: 'Stop being <b>founder-led.</b>' },
   { out: 'business-advisory-pt', lang: 'pt', kicker: 'Assessoria Biz Ops', title: 'Deixe de ser <b>imprescind&iacute;vel.</b>' },
   { out: 'about-pt', lang: 'pt', kicker: 'Sobre', title: 'Opera&ccedil;&otilde;es sob press&atilde;o em <b>tr&ecirc;s mundos diferentes.</b>' },
   { out: 'vessel-operating-system-pt', lang: 'pt', kicker: 'O Vessel Operating System', title: 'Veja onde o seu neg&oacute;cio est&aacute;, <b>e corrija o mais fraco.</b>' },
-  { out: 'free-resources-pt', lang: 'pt', kicker: 'Recursos gratuitos', title: 'Quatro formas de ver onde a sua ag&ecirc;ncia <b>est&aacute; mesmo.</b>' },
+  { out: 'free-resources-pt', lang: 'pt', kicker: 'Recursos gratuitos', title: 'Quatro formas de ver onde a sua empresa <b>est&aacute; mesmo.</b>' },
   { out: 'case-studies', lang: 'en', kicker: 'Case studies', title: 'What changes when the business <b>stops running through the founder.</b>' },
   { out: 'case-study-yunik', lang: 'en', kicker: 'Case study &middot; Yunik', title: '30% fewer decisions on the owner&rsquo;s desk <b>in five months.</b>' },
   { out: 'case-study-psicodramatizar', lang: 'en', kicker: 'Case study &middot; Psicodramatizar', title: '70% less money owed, <b>80% fewer late payments.</b>' },
-  { out: 'free-resources', lang: 'en', kicker: 'Free Resources', title: 'Four ways to see where your agency <b>actually stands.</b>' },
+  { out: 'free-resources', lang: 'en', kicker: 'Free Resources', title: 'Four ways to see where your business <b>actually stands.</b>' },
   { out: 'micro-consulting', lang: 'en', kicker: 'Micro consulting &middot; NabiaEdge', title: 'One operational problem, <b>fixed properly.</b>' },
   { out: 'vessel-operating-system', lang: 'en', kicker: 'The Vessel Operating System', title: 'See where your business stands, <b>then fix the weakest part first.</b>' },
 ];

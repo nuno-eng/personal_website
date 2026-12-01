@@ -20,7 +20,7 @@ add('seq-welcome-en', `You're in: ${NAME.en}`,
   <Layout lang="en" eyebrow={NAME.en} preview="What to expect, and one question for you." footer={seqFooter.en}>
     <H>Welcome to {NAME.en}.</H>
     <P>{'{{greeting}}'}</P>
-    <P>Thanks for subscribing. Every two weeks you get one operational idea for founder-led agencies: how work gets done, who owns what, and how to stop being the bottleneck. It&apos;s drawn from six years in the Portuguese Marines, seven and a half at Amazon, and the founders I work with now.</P>
+    <P>Thanks for subscribing. Every two weeks you get one operational idea for founder-led businesses: how work gets done, who owns what, and how to stop being the bottleneck. It&apos;s drawn from six years in the Portuguese Marines, seven and a half at Amazon, and the founders I work with now.</P>
     <P>No motivation, no filler. If an issue doesn&apos;t change what you do on Monday, I haven&apos;t done my job.</P>
     <Quote>One question to start: what is the operational problem taking most of your time right now?</Quote>
     <P>Hit reply and tell me. I read every answer, and the most common ones become future issues.</P>
@@ -32,7 +32,7 @@ add('seq-welcome-pt', `Boas-vindas às ${NAME.pt}`,
   <Layout lang="pt" eyebrow={NAME.pt} preview="O que esperar, e uma pergunta para si." footer={seqFooter.pt}>
     <H>Boas-vindas às {NAME.pt}.</H>
     <P>{'{{greeting}}'}</P>
-    <P>Obrigado por subscrever. De duas em duas semanas recebe uma ideia operacional para agências lideradas por fundadores: como o trabalho se faz, quem é responsável pelo quê, e como deixar de ser o gargalo. Com base em seis anos nos Fuzileiros, sete anos e meio na Amazon, e nos fundadores com quem trabalho hoje.</P>
+    <P>Obrigado por subscrever. De duas em duas semanas recebe uma ideia operacional para empresas lideradas pelo fundador: como o trabalho se faz, quem é responsável pelo quê, e como deixar de ser o gargalo. Com base em seis anos nos Fuzileiros, sete anos e meio na Amazon, e nos fundadores com quem trabalho hoje.</P>
     <P>Sem motivação vazia, sem enchimento. Se uma edição não mudar o que faz na segunda-feira, não fiz o meu trabalho.</P>
     <Quote>Uma pergunta para começar: qual é o problema operacional que mais tempo lhe ocupa neste momento?</Quote>
     <P>Responda a este email e diga-me. Leio todas as respostas, e as mais comuns tornam-se futuras edições.</P>
@@ -95,7 +95,7 @@ add('resource-pt', 'A sua c\u00f3pia: {{resourceTitle}}',
     <Details rows={[['Como usar', '{{howTo}}']]} />
     <P>{'{{next}}'}</P>
     <Cta href={vos('resource-email-pt')}>Fazer a avalia&ccedil;&atilde;o VOS gratuita</Cta>
-    <P>Se algo n&atilde;o fizer sentido para a sua ag&ecirc;ncia, responda a este email. Leio todas as respostas.</P>
+    <P>Se algo n&atilde;o fizer sentido para a sua empresa, responda a este email. Leio todas as respostas.</P>
     <Signature lang="pt" />
   </Layout>);
 
@@ -109,7 +109,7 @@ add('resource-en', 'Your copy: {{resourceTitle}}',
     <Details rows={[['How to use it', '{{howTo}}']]} />
     <P>{'{{next}}'}</P>
     <Cta href={vos('resource-email-en')}>Take the free VOS assessment</Cta>
-    <P>If anything in it doesn&apos;t make sense for your agency, reply to this email. I read every reply.</P>
+    <P>If anything in it doesn&apos;t make sense for your business, reply to this email. I read every reply.</P>
     <Signature lang="en" />
   </Layout>);
 
