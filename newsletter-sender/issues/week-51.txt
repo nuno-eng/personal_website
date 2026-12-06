@@ -2,12 +2,12 @@ export const READY = true;
 // ISO week of the send date (Tue 15 Dec 2026 is week 51).
 export const WEEK_NUMBER = 51;
 export const SUBJECT = 'Why most changes die in week six';
-export const PREVIEW_TEXT = 'The sprint took four weeks. The results took five months.';
+export const PREVIEW_TEXT = 'The first changes took four weeks. The results showed from month three.';
 =====
   intro: [
-    'With the 25-person brand activation agency from my first issue, the main build was a four-week sprint. We put in the basics: a client briefing, one owner per stage, quality checks before production, and the first set of written procedures.',
-    "The results didn't arrive in those four weeks. They built up over the next five months: 30% fewer decisions reached the director, he got about 10 hours a week back, and rework on what they manufacture fell by 20%.",
-    "The procedures didn't keep themselves going. What kept them going was the last thing the sprint set up: a weekly, monthly and quarterly review rhythm, with a small set of numbers, that the team ran.",
+    'With the 25-person brand activation agency from my first issue, we worked together for six months. The first four weeks put in the basics: a client briefing, one owner per stage, quality checks before production, and the first set of written procedures.',
+    "The results didn't arrive in those four weeks. They started to show from month three: 30% fewer decisions reached the director, he got about 10 hours a week back, and rework on what they manufacture fell by 20%.",
+    "The procedures didn't keep themselves going. What kept them going was something we set up in those first weeks: a weekly, monthly and quarterly review rhythm, with a small set of numbers, that the team ran.",
   ],
   sections: [
     {
